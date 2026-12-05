@@ -109,6 +109,9 @@ Artix7TestPrj/
 
 <div align="center" > <img src="/doc/Save_PRJ_To_TCL_GIT.png" width="100%"/> </div>
 
+>[!IMPORTANT]
+>During the project development process, if any source files, IP cores, or Block Designs are added or removed-or if the developer modifies the project settings-it is sufficient to simply re-run the Save_Prj_2_TCL.tcl script and commit the changes to GIT.
+
 # Deploying a Vivado project in an empty directory after cloning a Git repository:
 
 To deploy the project, you need to clone the Git repository into your working directory.
