@@ -56,6 +56,9 @@ You need to add two scripts-Save_Prj_2_TCL.tcl and Deploy_Project.tcl-from the t
 
 Once the project has been created, all source files have been moved outside the vv_Artix7TestPrj directory, and the project has been built, you must run the Save_Prj_2_TCL.tcl script.
 
+<div align="center" > <img src="/doc/Run_TCL_Script_Save.png" width="100%"/> </div>
+<div align="center" > <img src="/doc/Save_PRJ_To_TCL_Script.png" width="100%"/> </div>
+
 After Save_Prj_2_TCL.tcl completes successfully, it will generate several additional Tcl scripts that fully describe the project structure.
 
 ```text
