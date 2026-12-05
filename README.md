@@ -132,6 +132,6 @@ Once the script has finished running, a folder containing a Vivado project-fully
 
 <div align="center" > <img src="/doc/Deploy_Project_Result_Full.png" width="100%"/> </div>
 
-vv_Artix7 project structure:
+Generated vv_Artix7 project structure:
 
 <div align="center" > <img src="/doc/Deploy_Project_Result_Vivado.png" width="100%"/> </div>
