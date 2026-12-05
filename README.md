@@ -61,17 +61,21 @@ Once the project has been created, all source files have been moved outside the 
 <div align="center" > <img src="/doc/Run_TCL_Script_Save.png" width="100%"/> </div>
 <div align="center" > <img src="/doc/Save_PRJ_To_TCL_Script.png" width="100%"/> </div>
 
-After Save_Prj_2_TCL.tcl completes successfully, it will generate several additional Tcl scripts that fully describe the project structure.
+<br>
+  
+>[!NOTE]
+>After Save_Prj_2_TCL.tcl completes successfully, it will generate several additional Tcl scripts that fully describe the project structure:
+>
+> * Generate_Prj.tcl
+> * Generate_Prj_Import.tcl  
+> * Generate_Prj_Import.tcl  
+> * Generate_Prj_Import_BD.tcl  
+> * Generate_Prj_Import_IP.tcl  
+> * Generate_Prj_Import_Repo.tcl  
+>
+> <div align="center" > <img src="/doc/Save_PRJ_To_TCL_Result.png" width="100%"/> </div>
 
-```text
-Generate_Prj.tcl
-Generate_Prj_Import.tcl
-Generate_Prj_Import_BD.tcl
-Generate_Prj_Import_IP.tcl
-Generate_Prj_Import_Repo.tcl
-```
-
-<div align="center" > <img src="/doc/Save_PRJ_To_TCL_Result.png" width="100%"/> </div>
+<br>
 
 These scripts define the project structure and import the BD (Block Design) and IP cores. They also connect any user-defined repositories, if applicable.
 
