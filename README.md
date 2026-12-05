@@ -5,6 +5,8 @@ Tested in Vivado 2023.
 This template was created to allow for the quick saving of a project structure and its subsequent redeployment in a new location. 
 Only HDL files are stored in Git. The project structure is reconstructed using a Tcl script. 
 
+# Saving a Vivado project as a Tcl script:
+
 The standard Vivado project structure is as follows:
 
 ```text
@@ -106,3 +108,6 @@ Artix7TestPrj/
 ```
 
 <div align="center" > <img src="/doc/Save_PRJ_To_TCL_GIT.png" width="100%"/> </div>
+
+# Deploying a Vivado project in an empty directory after cloning a Git repository:
+
