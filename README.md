@@ -111,3 +111,12 @@ Artix7TestPrj/
 
 # Deploying a Vivado project in an empty directory after cloning a Git repository:
 
+To deploy the project, you need to clone the Git repository into your working directory.
+
+<div align="center" > <img src="/doc/GIT_Clone_Result.png" width="100%"/> </div>
+
+Next, you need to launch Vivado and execute the Deploy_Project.tcl script.
+
+<div align="center" > <img src="/doc/Run_TCL_Script_Deploy.png" width="100%"/> </div>
+
+<div align="center" > <img src="/doc/Deploy_Project.png" width="100%"/> </div>
