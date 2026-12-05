@@ -69,6 +69,8 @@ Generate_Prj_Import_IP.tcl
 Generate_Prj_Import_Repo.tcl
 ```
 
+<div align="center" > <img src="/doc/Save_PRJ_To_TCL_Result.png" width="100%"/> </div>
+
 These scripts define the project structure and import the BD (Block Design) and IP cores. They also connect any user-defined repositories, if applicable.
 
 All the Tcl scripts listed above must be placed under GIT version control.
