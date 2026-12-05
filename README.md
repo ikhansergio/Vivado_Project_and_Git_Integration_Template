@@ -120,3 +120,9 @@ Next, you need to launch Vivado and execute the Deploy_Project.tcl script.
 <div align="center" > <img src="/doc/Run_TCL_Script_Deploy.png" width="100%"/> </div>
 
 <div align="center" > <img src="/doc/Deploy_Project.png" width="100%"/> </div>
+
+Once the script has finished running, a folder containing a Vivado project-fully prepared for the build process-will appear in the source directory.
+
+<div align="center" > <img src="/doc/Deploy_Project_Result_Full.png" width="100%"/> </div>
+
+<div align="center" > <img src="/doc/Deploy_Project_Result_Vivado.png" width="100%"/> </div>
