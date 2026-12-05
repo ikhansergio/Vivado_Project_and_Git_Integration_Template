@@ -49,7 +49,54 @@ Artix7TestPrj/
 │  └──vv_Artix7TestPrj.xpr			    # Vivado project file
 ├──Deploy_Project.tcl				    # Script to build/deploy the Vivado project
 ├──Save_Prj_2_TCL.tcl				    # Script to export the project back to Tcl
-└──README.md
+└──README.md				            # README.md
 ```
 
+You need to add two scripts-Save_Prj_2_TCL.tcl and Deploy_Project.tcl-from the tcl directory of this template to your project.
+
 Once the project has been created, all source files have been moved outside the vv_Artix7TestPrj directory, and the project has been built, you must run the Save_Prj_2_TCL.tcl script.
+
+After Save_Prj_2_TCL.tcl completes successfully, it will generate several additional Tcl scripts that fully describe the project structure.
+
+```text
+Generate_Prj.tcl
+Generate_Prj_Import.tcl
+Generate_Prj_Import_BD.tcl
+Generate_Prj_Import_IP.tcl
+Generate_Prj_Import_Repo.tcl
+```
+
+These scripts define the project structure and import the BD (Block Design) and IP cores. They also connect any user-defined repositories, if applicable.
+
+All the Tcl scripts listed above must be placed under GIT version control.
+
+The project structure will look as follows:
+
+```text
+Artix7TestPrj/
+├──constr/				            # Constraints files (XDC), tracked by Git	
+│  └──top.xdc
+├──doc/				                    # Project documentation, tracked by Git	
+├──sim/				                    # Simulation testbenches, tracked by Git	
+│  └──top_tb.v
+├──src/				                    # HDL source files, tracked by Git	
+│  └──top.v
+├──vv_Artix7TestPrj/				    # Vivado working directory (auto-generated)
+│  ├──vv_Artix7TestPrj.cache/     
+│  ├──vv_Artix7TestPrj.hw/
+│  ├──vv_Artix7TestPrj.ip_user_files/
+│  ├──vv_Artix7TestPrj.runs/      
+│  ├──vv_Artix7TestPrj.sim/
+│  ├──vv_Artix7TestPrj.srcs/
+│  └──vv_Artix7TestPrj.xpr			    # Vivado project file
+├──Deploy_Project.tcl				    # Script to build/deploy the Vivado project, tracked by Git	
+├──Save_Prj_2_TCL.tcl				    # Script to export the project back to Tcl, tracked by Git	
+├──Generate_Prj.tcl				    # Script to build/deploy the Vivado project from Tcl, tracked by Git	
+├──Generate_Prj_Import.tcl			    # Script to build/deploy the Vivado project from Tcl, tracked by Git	
+├──Generate_Prj_Import_BD.tcl			    # Script to build/deploy the Vivado project from Tcl, tracked by Git	
+├──Generate_Prj_Import_IP.tcl			    # Script to build/deploy the Vivado project from Tcl, tracked by Git	
+├──Generate_Prj_Import_Repo.tcl			    # Script to build/deploy the Vivado project from Tcl, tracked by Git	
+└──README.md				            # README.md, tracked by Git	
+
+```
+
