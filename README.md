@@ -5,6 +5,8 @@ Tested in Vivado 2023.
 This template was created to allow for the quick saving of a project structure and its subsequent redeployment in a new location. 
 Only HDL files are stored in Git. The project structure is reconstructed using a Tcl script. 
 
+# Saving a Vivado project as a Tcl script:
+
 The standard Vivado project structure is as follows:
 
 ```text
@@ -59,17 +61,21 @@ Once the project has been created, all source files have been moved outside the 
 <div align="center" > <img src="/doc/Run_TCL_Script_Save.png" width="100%"/> </div>
 <div align="center" > <img src="/doc/Save_PRJ_To_TCL_Script.png" width="100%"/> </div>
 
-After Save_Prj_2_TCL.tcl completes successfully, it will generate several additional Tcl scripts that fully describe the project structure.
+<br>
+  
+>[!NOTE]
+>After Save_Prj_2_TCL.tcl completes successfully, it will generate several additional Tcl scripts that fully describe the project structure:
+>
+> * Generate_Prj.tcl
+> * Generate_Prj_Import.tcl  
+> * Generate_Prj_Import.tcl  
+> * Generate_Prj_Import_BD.tcl  
+> * Generate_Prj_Import_IP.tcl  
+> * Generate_Prj_Import_Repo.tcl  
+>
+> <div align="center" > <img src="/doc/Save_PRJ_To_TCL_Result.png" width="100%"/> </div>
 
-```text
-Generate_Prj.tcl
-Generate_Prj_Import.tcl
-Generate_Prj_Import_BD.tcl
-Generate_Prj_Import_IP.tcl
-Generate_Prj_Import_Repo.tcl
-```
-
-<div align="center" > <img src="/doc/Save_PRJ_To_TCL_Result.png" width="100%"/> </div>
+<br>
 
 These scripts define the project structure and import the BD (Block Design) and IP cores. They also connect any user-defined repositories, if applicable.
 
@@ -105,3 +111,27 @@ Artix7TestPrj/
 
 ```
 
+<div align="center" > <img src="/doc/Save_PRJ_To_TCL_GIT.png" width="100%"/> </div>
+
+>[!IMPORTANT]
+>During the project development process, if any source files, IP cores, or Block Designs are added or removed-or if the developer modifies the project settings-it is sufficient to simply re-run the Save_Prj_2_TCL.tcl script and commit the changes to GIT.
+
+# Deploying a Vivado project in an empty directory after cloning a Git repository:
+
+To deploy the project, you need to clone the Git repository into your working directory.
+
+<div align="center" > <img src="/doc/GIT_Clone_Result.png" width="100%"/> </div>
+
+Next, you need to launch Vivado and execute the Deploy_Project.tcl script.
+
+<div align="center" > <img src="/doc/Run_TCL_Script_Deploy.png" width="100%"/> </div>
+
+<div align="center" > <img src="/doc/Deploy_Project.png" width="100%"/> </div>
+
+Once the script has finished running, a folder containing a Vivado project-fully prepared for the build process-will appear in the source directory.
+
+<div align="center" > <img src="/doc/Deploy_Project_Result_Full.png" width="100%"/> </div>
+
+Generated vv_Artix7 project structure:
+
+<div align="center" > <img src="/doc/Deploy_Project_Result_Vivado.png" width="100%"/> </div>
