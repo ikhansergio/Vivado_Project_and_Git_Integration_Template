@@ -260,4 +260,26 @@ if {$start_idx != -1} {
     puts "Error: string '$anchor' not found."
 }
 
+#******************************************************************************
+# Creating a script for a deployment project.
+#******************************************************************************
+
+set fp [open "../Deploy_Project.tcl" "w"]
+set gen_time [clock format [clock seconds] -format "%Y-%m-%d %H:%M:%S"]
+puts $fp "# Deploy_Project script."
+puts $fp "# Generated on: $gen_time"
+puts $fp " "
+puts $fp "set script_dir \[file dirname \[info script]]"
+puts $fp "cd \$script_dir"
+puts $fp " "
+puts $fp "source Generate_Prj.tcl"
+puts $fp " "
+puts $fp "set origin_dir \[get_property DIRECTORY \[current_project]]"
+puts $fp "cd \$origin_dir"
+
+puts $fp " "
+close $fp
+
+puts "Creating a script for a deployment project is done."	
+
 puts "Generation complete!!!"
